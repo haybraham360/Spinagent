@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offboarding Tracker</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="wrap">
+      <h1>Offboarding Tracker</h1>
+      <p>Track leavers from clearance to final pay. Everything is saved in this browser.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="banner" class="banner" role="status" hidden></p>
+
+    <section class="stats" aria-label="Summary">
+      <div class="stat"><span class="stat-label">Total exits</span><strong id="stat-total">0</strong></div>
+      <div class="stat"><span class="stat-label">Fully cleared</span><strong id="stat-cleared">0</strong></div>
+      <div class="stat"><span class="stat-label">Total final pay</span><strong id="stat-pay">₦0</strong></div>
+      <div class="stat stat-warn"><span class="stat-label">Overdue</span><strong id="stat-overdue">0</strong></div>
+    </section>
+
+    <div class="layout">
+      <section class="panel form-panel" aria-labelledby="form-title">
+        <h2 id="form-title">Add employee</h2>
+        <form id="employee-form" novalidate>
+          <div class="field">
+            <label for="field-name">Full name</label>
+            <input id="field-name" class="input-cell" type="text" autocomplete="off" maxlength="80">
+            <p id="error-name" class="field-error"></p>
+          </div>
+          <div class="field">
+            <label for="field-department">Department</label>
+            <select id="field-department" class="input-cell"></select>
+            <p id="error-department" class="field-error"></p>
+          </div>
+          <div class="field">
+            <label for="field-exitType">Exit type</label>
+            <select id="field-exitType" class="input-cell"></select>
+            <p id="error-exitType" class="field-error"></p>
+          </div>
+          <div class="field">
+            <label for="field-lastWorkingDay">Last working day</label>
+            <input id="field-lastWorkingDay" class="input-cell" type="date">
+            <p id="error-lastWorkingDay" class="field-error"></p>
+          </div>
+          <div class="form-buttons">
+            <button id="form-submit" class="btn btn-primary" type="submit">Add employee</button>
+            <button id="form-cancel" class="btn btn-secondary" type="button" hidden>Cancel</button>
+          </div>
+        </form>
+        <p class="legend"><span class="legend-swatch"></span> Yellow boxes are for you to fill in.</p>
+      </section>
+
+      <section class="panel list-panel" aria-labelledby="list-title">
+        <div class="list-heading">
+          <h2 id="list-title">Employees leaving</h2>
+          <span id="result-count" class="result-count"></span>
+        </div>
+        <div class="filters">
+          <div class="field">
+            <label for="filter-search">Search by name</label>
+            <input id="filter-search" type="search" placeholder="Type a name">
+          </div>
+          <div class="field">
+            <label for="filter-status">Status</label>
+            <select id="filter-status"></select>
+          </div>
+          <div class="field">
+            <label for="filter-department">Department</label>
+            <select id="filter-department"></select>
+          </div>
+          <button id="filter-clear" class="btn btn-secondary" type="button">Clear filters</button>
+        </div>
+        <p id="empty-state" class="empty-state" hidden></p>
+        <div id="employee-list" class="employee-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/status.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/dom.js"></script>
+  <script src="js/card.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
