@@ -1,0 +1,5 @@
+# Only the app itself is published; docs, tests and tooling stay on GitHub.
+/*
+!index.html
+!css
+!js
