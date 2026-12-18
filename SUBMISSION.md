@@ -7,7 +7,7 @@
 | **Time started / finished** | &nbsp; |
 | **Stack used** | HTML + CSS + vanilla JavaScript, localStorage, Node built-in test runner (no frameworks, no dependencies) |
 | **Claude / AI tool used** | Claude Code (Claude Opus 5.5) in VS Code |
-| **App link / Repo** | &nbsp; |
+| **App link / Repo** | https://github.com/haybraham360/Spinagent |
 
 ---
 
