@@ -3,6 +3,9 @@
 A one-page web app for HR to track employees who are leaving: clearance checklist, automatic status, final pay and a dashboard. Data is saved in the browser, so it survives a refresh.
 
 ## Run it
+**Live:** https://spinagent.vercel.app (nothing to install)
+
+Or locally:
 1. Download or clone this folder.
 2. Double-click `index.html` (Chrome, Edge, Safari or Firefox). No install, no server, no internet needed.
 3. Optional, to run the tests: `node --test` (Node 18+). 19 unit tests.

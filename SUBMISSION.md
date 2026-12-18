@@ -7,13 +7,15 @@
 | **Time started / finished** | &nbsp; |
 | **Stack used** | HTML + CSS + vanilla JavaScript, localStorage, Node built-in test runner (no frameworks, no dependencies) |
 | **Claude / AI tool used** | Claude Code (Claude Opus 5.5) in VS Code |
-| **App link / Repo** | https://github.com/haybraham360/Spinagent |
+| **Live app** | https://spinagent.vercel.app |
+| **Repo** | https://github.com/haybraham360/Spinagent |
 
 ---
 
 ## 1. Working app + how to run it
 ```
-1. Unzip / clone the folder.
+0. Live: open https://spinagent.vercel.app (nothing to install).
+1. Or locally: unzip / clone the folder.
 2. Double-click index.html. It opens in any browser, with no install and no server.
 3. Optional: run `node --test` to run the 19 unit tests (Node 18+).
 ```
